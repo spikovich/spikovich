@@ -11,6 +11,7 @@
 - 🌐 Aspiring **Network Engineer**
 - 💻 Currently learning **C++, C, and Rust**
 - 💡 Passionate about networking and low-level programming
+- 💻 Currently Network Engineer at DELL 
 
 🛠️ Languages and Tools
 
